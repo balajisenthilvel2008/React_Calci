@@ -300,10 +300,10 @@ createRoot(document.getElementById('root')).render(
 
 ## OUTPUT
 
-![alt text](img/image.png)
+![alt text](./Calculator/img/image.png)
 <br>
 
-![alt text](img/image-1.png)
+![alt text](./Calculator/img/image-1.png)
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
